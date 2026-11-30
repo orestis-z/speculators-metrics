@@ -502,7 +502,7 @@ metadata:
 spec:
   instanceSelector:
     matchLabels:
-      dashboards: grafana  # TODO: use the label of the cluster's Grafana CR
+      dashboards: grafana
   plugins:
     - name: yesoreyeram-infinity-datasource
       version: "4.1.8"
@@ -527,7 +527,7 @@ metadata:
 spec:
   instanceSelector:
     matchLabels:
-      dashboards: grafana  # TODO: use the label of the cluster's Grafana CR
+      dashboards: grafana
   plugins:
     - name: yesoreyeram-infinity-datasource
       version: "4.1.8"

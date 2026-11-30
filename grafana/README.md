@@ -17,7 +17,7 @@ Edit `gen_dashboards.py`, not the JSON, and not the dashboards in the Grafana UI
 | --- | --- |
 | `gen_dashboards.py` | Source of truth. Writes `dashboards/*.json` and `k8s/speculators-ci-grafana.yaml`. |
 | `dashboards/*.json` | Generated dashboard JSON, for import or `push.sh`. |
-| `k8s/speculators-ci-grafana.yaml` | Generated Grafana Operator `GrafanaDatasource` + `GrafanaDashboard` CRs. Fill in the `instanceSelector` label before applying. |
+| `k8s/speculators-ci-grafana.yaml` | Generated Grafana Operator `GrafanaDatasource` + `GrafanaDashboard` CRs targeting `dashboards: grafana` in `grafana-monitoring`. |
 | `push.sh` | Uploads `dashboards/*.json` through the Grafana HTTP API (overwrites by uid). |
 | `test_queries.py` | Runs every dropdown query and main query against a Grafana and prints options and row counts. |
 
